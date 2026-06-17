@@ -1,0 +1,354 @@
+[
+  {
+    "id": "a1b2c3d4e5f6",
+    "name": "Anomali Coffee Senopati",
+    "category": ["Cafe", "Coffee"],
+    "area": ["Senopati", "South Jakarta"],
+    "features": ["specialty coffee", "single origin", "wifi", "power outlets", "air conditioned"],
+    "description": "One of Jakarta's pioneering specialty coffee roasters. Anomali is a relaxed and quiet cafe known for excellent pour over and espresso. Great for working and coffee hopping with a wide selection of single origin beans.",
+    "address": "Jl. Senopati No.22, Kebayoran Baru, Jakarta Selatan",
+    "openingHours": ["Mon-Sun 07:00-22:00"],
+    "sourceUrl": "https://manual.co.id/directory/anomali-coffee-senopati/",
+    "priceLevel": 2,
+    "scoreHints": {
+      "reading": 3,
+      "working": 5,
+      "coffeeHopping": 6,
+      "breakfast": 2
+    }
+  },
+  {
+    "id": "b2c3d4e5f6a7",
+    "name": "Tanamera Coffee Kemang",
+    "category": ["Cafe", "Coffee", "Roastery"],
+    "area": ["Kemang", "South Jakarta"],
+    "features": ["in-house roastery", "specialty coffee", "batch brew", "cupping sessions"],
+    "description": "Tanamera is a local specialty coffee roastery with a beautiful cafe space in Kemang. Known for serious coffee credentials — third wave approach with direct trade. Ideal for coffee hopping enthusiasts who want to explore Indonesia's best beans.",
+    "address": "Jl. Kemang Raya No.3, Kemang, Jakarta Selatan",
+    "openingHours": ["Mon-Sun 07:30-22:00"],
+    "sourceUrl": "https://manual.co.id/directory/tanamera-coffee-kemang/",
+    "priceLevel": 2,
+    "scoreHints": {
+      "coffeeHopping": 8,
+      "reading": 2,
+      "working": 2,
+      "breakfast": 1
+    }
+  },
+  {
+    "id": "c3d4e5f6a7b8",
+    "name": "Djournal House",
+    "category": ["Cafe", "Restaurant", "Brunch"],
+    "area": ["SCBD", "South Jakarta"],
+    "features": ["all day breakfast", "brunch menu", "pastry", "coffee"],
+    "description": "Djournal House is a beautifully designed all-day cafe with a strong brunch and breakfast menu. Natural light fills the space and the ambiance is warm and comfortable. Popular for weekend brunch with eggs benedict, granola and excellent pastries.",
+    "address": "Jl. Jend. Sudirman, SCBD, Jakarta Selatan",
+    "openingHours": ["Mon-Sun 07:00-22:00"],
+    "sourceUrl": "https://manual.co.id/directory/djournal-house/",
+    "priceLevel": 3,
+    "scoreHints": {
+      "breakfast": 6,
+      "brunch": 7,
+      "coffeeHopping": 3,
+      "reading": 2,
+      "dateNight": 2
+    }
+  },
+  {
+    "id": "d4e5f6a7b8c9",
+    "name": "Union Jakarta",
+    "category": ["Restaurant", "Bistro"],
+    "area": ["SCBD", "South Jakarta"],
+    "features": ["full menu", "brunch", "dinner service", "cocktails", "wine list"],
+    "description": "Union is a beloved Jakarta bistro known for its warm bistro atmosphere, solid lunch and dinner menu, and great cocktail selection. One of the city's reliable all-rounders for a proper dinner outing.",
+    "address": "Jl. Jend. Sudirman Kav.52-53, SCBD, Jakarta Selatan",
+    "openingHours": ["Mon-Sun 11:00-23:00"],
+    "sourceUrl": "https://manual.co.id/directory/union-jakarta/",
+    "priceLevel": 3,
+    "scoreHints": {
+      "lunch": 5,
+      "dinner": 6,
+      "brunch": 3,
+      "cocktail": 3,
+      "dateNight": 4
+    }
+  },
+  {
+    "id": "e5f6a7b8c9d0",
+    "name": "Moonbucks Coffee",
+    "category": ["Cafe", "Coffee"],
+    "area": ["Cikajang", "South Jakarta"],
+    "features": ["specialty coffee", "quiet", "reading friendly", "books on shelf", "natural light"],
+    "description": "A tucked-away quiet cafe on Cikajang with natural light, bookshelves, and a relaxed reading atmosphere. Perfect for a slow morning with a book. The baristas are friendly and the pour over selection is solid.",
+    "address": "Jl. Cikajang No.5, Kebayoran Baru, Jakarta Selatan",
+    "openingHours": ["Mon-Sun 08:00-21:00"],
+    "sourceUrl": "https://manual.co.id/directory/moonbucks-coffee/",
+    "priceLevel": 2,
+    "scoreHints": {
+      "reading": 7,
+      "working": 4,
+      "coffeeHopping": 4,
+      "breakfast": 1
+    }
+  },
+  {
+    "id": "f6a7b8c9d0e1",
+    "name": "Copper Chimney",
+    "category": ["Bar", "Cocktail Bar"],
+    "area": ["Kemang", "South Jakarta"],
+    "features": ["craft cocktails", "spirit collection", "intimate setting", "candlelight"],
+    "description": "Copper Chimney is an intimate cocktail bar in Kemang with a serious spirit collection and signature cocktails crafted by skilled bartenders. Romantic, dim-lit ambiance makes it perfect for a date night or a nightcap after dinner.",
+    "address": "Jl. Kemang Raya No.45, Kemang, Jakarta Selatan",
+    "openingHours": ["Tue-Sun 18:00-01:00"],
+    "sourceUrl": "https://manual.co.id/directory/copper-chimney/",
+    "priceLevel": 3,
+    "scoreHints": {
+      "cocktail": 8,
+      "dateNight": 7,
+      "dinner": 1
+    }
+  },
+  {
+    "id": "a7b8c9d0e1f2",
+    "name": "Shelter Resto & Bar",
+    "category": ["Restaurant", "Bar"],
+    "area": ["Kemang", "South Jakarta"],
+    "features": ["full dinner menu", "cocktail bar", "outdoor seating", "live music"],
+    "description": "Shelter is a popular Kemang institution combining a solid dinner menu with a well-stocked bar. The outdoor garden area is beautiful in the evening. Good for dinner followed by casual drinks.",
+    "address": "Jl. Kemang Timur No.11A, Kemang, Jakarta Selatan",
+    "openingHours": ["Mon-Sun 11:00-01:00"],
+    "sourceUrl": "https://manual.co.id/directory/shelter-resto-bar/",
+    "priceLevel": 3,
+    "scoreHints": {
+      "dinner": 6,
+      "cocktail": 4,
+      "casual": 5,
+      "dateNight": 3
+    }
+  },
+  {
+    "id": "b8c9d0e1f2a3",
+    "name": "Akbar Bakery & Coffee",
+    "category": ["Bakery", "Cafe"],
+    "area": ["Menteng", "Central Jakarta"],
+    "features": ["fresh pastry", "breakfast set", "filter coffee", "cozy interior"],
+    "description": "A charming neighbourhood bakery in Menteng serving excellent croissants, sourdough toast and filter coffee. Opens early and perfect for a quiet breakfast. The interior is cozy with natural light and warm tones.",
+    "address": "Jl. HOS Cokroaminoto No.79, Menteng, Jakarta Pusat",
+    "openingHours": ["Mon-Sun 06:30-19:00"],
+    "sourceUrl": "https://manual.co.id/directory/akbar-bakery/",
+    "priceLevel": 1,
+    "scoreHints": {
+      "breakfast": 7,
+      "brunch": 4,
+      "coffeeHopping": 2,
+      "reading": 3
+    }
+  },
+  {
+    "id": "c9d0e1f2a3b4",
+    "name": "Kopi Soe Senayan",
+    "category": ["Cafe", "Coffee"],
+    "area": ["Senayan", "South Jakarta"],
+    "features": ["specialty coffee", "quick service", "affordable", "busy vibe"],
+    "description": "Kopi Soe is a well-loved local specialty coffee chain with great value espresso-based drinks and filter options. The Senayan outlet is small but has a lively buzz. Great for a quick coffee stop during coffee hopping.",
+    "address": "Jl. Asia Afrika, Gelora, Senayan, Jakarta Pusat",
+    "openingHours": ["Mon-Sun 07:00-21:00"],
+    "sourceUrl": "https://manual.co.id/directory/kopi-soe-senayan/",
+    "priceLevel": 1,
+    "scoreHints": {
+      "coffeeHopping": 5,
+      "breakfast": 2,
+      "working": 1
+    }
+  },
+  {
+    "id": "d0e1f2a3b4c5",
+    "name": "Boca Restaurant & Bar",
+    "category": ["Restaurant", "Bar", "Bistro"],
+    "area": ["Cipete", "South Jakarta"],
+    "features": ["Spanish food", "wine list", "cocktails", "evening ambiance", "sharing plates"],
+    "description": "Boca brings Spanish bistro energy to South Jakarta. Excellent sharing plates, a well-curated wine list and solid cocktails. Perfect for a relaxed dinner with friends or a date night. The space has warm lighting and an intimate feel.",
+    "address": "Jl. Cipete Raya No.8, Cipete, Jakarta Selatan",
+    "openingHours": ["Tue-Sun 17:00-23:00"],
+    "sourceUrl": "https://manual.co.id/directory/boca-restaurant/",
+    "priceLevel": 3,
+    "scoreHints": {
+      "dinner": 7,
+      "cocktail": 5,
+      "dateNight": 6
+    }
+  },
+  {
+    "id": "e1f2a3b4c5d6",
+    "name": "Saka Cafe",
+    "category": ["Cafe", "Coffee"],
+    "area": ["Cipete", "South Jakarta"],
+    "features": ["relaxed atmosphere", "natural materials", "specialty coffee", "light food"],
+    "description": "Saka is a calm and naturally lit cafe in Cipete with a relaxed, unhurried atmosphere. Perfect for reading or a slow afternoon with coffee. The space uses wood and plants to create a calming environment.",
+    "address": "Jl. Cipete Raya No.20, Cipete, Jakarta Selatan",
+    "openingHours": ["Mon-Sun 08:00-22:00"],
+    "sourceUrl": "https://manual.co.id/directory/saka-cafe/",
+    "priceLevel": 2,
+    "scoreHints": {
+      "reading": 6,
+      "coffeeHopping": 4,
+      "working": 3,
+      "breakfast": 2
+    }
+  },
+  {
+    "id": "f2a3b4c5d6e7",
+    "name": "Cassis Kitchen",
+    "category": ["Restaurant", "Brunch", "Cafe"],
+    "area": ["Kebayoran Baru", "South Jakarta"],
+    "features": ["brunch menu", "all day breakfast", "home-style cooking", "pastry"],
+    "description": "Cassis Kitchen is a home-style brunch spot in Kebayoran Baru known for hearty breakfasts and weekend brunch. The food feels personal and comforting — think French toast, avocado toast and great eggs.",
+    "address": "Jl. Brawijaya No.15, Kebayoran Baru, Jakarta Selatan",
+    "openingHours": ["Mon-Sun 08:00-21:00"],
+    "sourceUrl": "https://manual.co.id/directory/cassis-kitchen/",
+    "priceLevel": 2,
+    "scoreHints": {
+      "breakfast": 6,
+      "brunch": 8,
+      "lunch": 3,
+      "reading": 2
+    }
+  },
+  {
+    "id": "a3b4c5d6e7f8",
+    "name": "Awan Segar",
+    "category": ["Restaurant"],
+    "area": ["Tebet", "South Jakarta"],
+    "features": ["Indonesian food", "nasi campur", "affordable", "local"],
+    "description": "Awan Segar is a beloved local warung in Tebet serving excellent nasi campur and traditional Indonesian comfort food. A proper local lunch experience. Packed during lunch hours — arrive early.",
+    "address": "Jl. Tebet Barat Dalam No.3, Tebet, Jakarta Selatan",
+    "openingHours": ["Mon-Sat 09:00-17:00"],
+    "sourceUrl": "https://manual.co.id/directory/awan-segar/",
+    "priceLevel": 1,
+    "scoreHints": {
+      "lunch": 6,
+      "breakfast": 2
+    }
+  },
+  {
+    "id": "b4c5d6e7f8a9",
+    "name": "Namaaz Dining",
+    "category": ["Restaurant", "Fine Dining"],
+    "area": ["Cipete", "South Jakarta"],
+    "features": ["tasting menu", "innovative Indonesian", "evening only", "reservation required"],
+    "description": "Namaaz Dining is Jakarta's most celebrated molecular gastronomy experience — a theatrical evening tasting menu reimagining Indonesian cuisine. Reserve weeks in advance. Not for everyday dining but unmissable for a special dinner.",
+    "address": "Jl. Cipete Raya No.48, Cipete, Jakarta Selatan",
+    "openingHours": ["Tue-Sun 19:00-23:00"],
+    "sourceUrl": "https://manual.co.id/directory/namaaz-dining/",
+    "priceLevel": 4,
+    "scoreHints": {
+      "dinner": 9,
+      "dateNight": 9
+    }
+  },
+  {
+    "id": "c5d6e7f8a9b0",
+    "name": "Common Grounds",
+    "category": ["Cafe", "Coffee"],
+    "area": ["SCBD", "South Jakarta"],
+    "features": ["specialty coffee", "working friendly", "fast wifi", "power outlets", "modern interior"],
+    "description": "Common Grounds is a modern specialty coffee bar in SCBD with consistently excellent espresso and a laptop-friendly setup. Known for strong wifi, ample power outlets and a productive atmosphere. Popular with the young professional crowd.",
+    "address": "Jl. Jend. Sudirman, SCBD, Jakarta Selatan",
+    "openingHours": ["Mon-Sun 07:00-22:00"],
+    "sourceUrl": "https://manual.co.id/directory/common-grounds/",
+    "priceLevel": 2,
+    "scoreHints": {
+      "working": 7,
+      "coffeeHopping": 5,
+      "reading": 3
+    }
+  },
+  {
+    "id": "d6e7f8a9b0c1",
+    "name": "Bottega Ristorante",
+    "category": ["Restaurant", "Italian"],
+    "area": ["Senopati", "South Jakarta"],
+    "features": ["Italian menu", "wine list", "pasta", "dinner service", "romantic ambiance"],
+    "description": "Bottega is a romantic Italian restaurant in Senopati with excellent handmade pasta, a curated wine list and intimate lighting. A great date night dinner venue. The truffle pasta and tiramisu are standouts.",
+    "address": "Jl. Senopati No.78, Kebayoran Baru, Jakarta Selatan",
+    "openingHours": ["Mon-Sun 11:30-23:00"],
+    "sourceUrl": "https://manual.co.id/directory/bottega-ristorante/",
+    "priceLevel": 3,
+    "scoreHints": {
+      "dinner": 7,
+      "lunch": 4,
+      "dateNight": 7,
+      "cocktail": 2
+    }
+  },
+  {
+    "id": "e7f8a9b0c1d2",
+    "name": "The Goods Cafe",
+    "category": ["Cafe", "Coffee", "Brunch"],
+    "area": ["Blok M", "South Jakarta"],
+    "features": ["brunch", "all day breakfast", "specialty coffee", "books", "retail"],
+    "description": "The Goods Cafe is a concept cafe with bookshelves, specialty coffee and a solid brunch menu. The interior is carefully curated and feels like a lifestyle editorial. Good for reading, working or a weekend brunch with friends.",
+    "address": "Gandaria City Mall, Jl. Sultan Iskandar Muda, Blok M, Jakarta Selatan",
+    "openingHours": ["Mon-Sun 10:00-22:00"],
+    "sourceUrl": "https://manual.co.id/directory/the-goods-cafe/",
+    "priceLevel": 2,
+    "scoreHints": {
+      "reading": 5,
+      "working": 3,
+      "brunch": 5,
+      "coffeeHopping": 4
+    }
+  },
+  {
+    "id": "f8a9b0c1d2e3",
+    "name": "Dragonfly Bar",
+    "category": ["Bar", "Nightlife", "Cocktail Bar"],
+    "area": ["SCBD", "South Jakarta"],
+    "features": ["cocktails", "spirits collection", "late night", "DJ", "lively atmosphere"],
+    "description": "Dragonfly is one of Jakarta's iconic late-night venues. A polished cocktail bar and club with an extensive spirit collection and signature cocktails. Lively on weekends with a well-dressed crowd.",
+    "address": "Jl. Jend. Sudirman Kav.36, SCBD, Jakarta Selatan",
+    "openingHours": ["Wed-Sun 21:00-04:00"],
+    "sourceUrl": "https://manual.co.id/directory/dragonfly-bar/",
+    "priceLevel": 4,
+    "scoreHints": {
+      "cocktail": 7,
+      "lively": 8,
+      "casual": 2
+    }
+  },
+  {
+    "id": "a9b0c1d2e3f4",
+    "name": "Everyday Smart Coffee",
+    "category": ["Cafe", "Coffee"],
+    "area": ["Tebet", "South Jakarta"],
+    "features": ["specialty coffee", "affordable", "local crowd", "filter coffee"],
+    "description": "Everyday Smart Coffee is a no-frills specialty coffee shop in Tebet beloved for excellent filter coffee at honest prices. The baristas know their beans and the atmosphere is unpretentious. A great coffee hopping stop.",
+    "address": "Jl. Tebet Timur Dalam No.8, Tebet, Jakarta Selatan",
+    "openingHours": ["Mon-Sun 07:00-21:00"],
+    "sourceUrl": "https://manual.co.id/directory/everyday-smart-coffee/",
+    "priceLevel": 1,
+    "scoreHints": {
+      "coffeeHopping": 6,
+      "working": 2,
+      "reading": 2
+    }
+  },
+  {
+    "id": "b0c1d2e3f4a5",
+    "name": "Skye Bar & Restaurant",
+    "category": ["Bar", "Restaurant", "Rooftop"],
+    "area": ["Thamrin", "Central Jakarta"],
+    "features": ["rooftop", "cocktails", "city view", "dinner", "sunset view"],
+    "description": "Skye offers one of Jakarta's best rooftop experiences — sweeping city views, solid cocktails, and a full dinner menu. The sunset hour is stunning and the cocktail list is well-crafted. Great for a dramatic date night or evening with friends.",
+    "address": "BCA Tower 56th Floor, Jl. M.H. Thamrin No.22, Jakarta Pusat",
+    "openingHours": ["Mon-Sun 17:00-01:00"],
+    "sourceUrl": "https://manual.co.id/directory/skye-bar/",
+    "priceLevel": 4,
+    "scoreHints": {
+      "cocktail": 7,
+      "dinner": 5,
+      "dateNight": 8,
+      "lively": 4
+    }
+  }
+]
